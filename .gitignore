@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Databases / runtime data
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual filesystem runtime data
+Trash/
+virtual_files/*
+!virtual_files/.gitkeep
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
